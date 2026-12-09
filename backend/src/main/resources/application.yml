@@ -1,0 +1,54 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: driveeasy-crfms
+
+  # ============================================================================
+  # MySQL Database Configuration (driveeasy_crfms)
+  # ============================================================================
+  # Before starting the backend:
+  #   1. Ensure MySQL 8.x is running on localhost:3306
+  #   2. Create database (or let createDatabaseIfNotExist=true create it):
+  #        CREATE DATABASE IF NOT EXISTS driveeasy_crfms;
+  #   3. Update `username` and `password` below (or set DB_USER / DB_PASS env vars)
+  #      to match your local MySQL credentials.
+  # ============================================================================
+  datasource:
+    # JDBC URL: automatically creates the `driveeasy_crfms` schema if it does not exist
+    url: ${DB_URL:jdbc:mysql://localhost:3306/driveeasy_crfms?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Karachi}
+    # MySQL username (default: root)
+    username: ${DB_USER:root}
+    # MySQL password (replace with your MySQL root password or set DB_PASS environment variable)
+    password: ${DB_PASS:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      # Automatically creates/updates all tables on startup from JPA entities
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# ==============================================================================
+# Application-Specific Settings (JWT Security, CORS, Seed Data)
+# ==============================================================================
+app:
+  jwt:
+    # Base64-encoded 256-bit secret key for signing JWT tokens (override in production)
+    secret: ${JWT_SECRET:RHJpdmVFYXN5Q1JGTVNTdXBlclNlY3JldEtleUZvckZBU1ROVVNFU1Blc2hhd2FyMjAyNkJDUzNB}
+    expiration-ms: 86400000 # 24 hours
+  cors:
+    allowed-origins: http://localhost:5173,http://localhost:3000
+  seed:
+    enabled: true

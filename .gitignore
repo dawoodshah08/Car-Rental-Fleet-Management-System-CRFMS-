@@ -1,0 +1,17 @@
+# Backend build & IDE files
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+.idea/
+*.iml
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
