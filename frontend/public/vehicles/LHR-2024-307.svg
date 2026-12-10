@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="floor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <ellipse cx="300" cy="268" rx="220" ry="30" fill="url(#floor)"/>
+  
+        <path d="M110 236 L128 195 L188 150 C205 138 228 135 265 135 H340 C372 135 398 150 422 180 L475 196 C486 200 492 210 492 224 V242 H108 V236 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+        <path d="M198 182 L222 147 H332 C356 147 378 160 398 182 Z" fill="#0f172a" opacity="0.9"/>
+        <line x1="292" y1="147" x2="292" y2="182" stroke="#e2e8f0" stroke-width="4"/>
+        <rect x="466" y="204" width="22" height="8" rx="3" fill="#2563eb"/>
+        <circle cx="192" cy="244" r="27" fill="#0f172a" stroke="#cbd5e1" stroke-width="4"/>
+        <circle cx="192" cy="244" r="12" fill="#94a3b8"/>
+        <circle cx="408" cy="244" r="27" fill="#0f172a" stroke="#cbd5e1" stroke-width="4"/>
+        <circle cx="408" cy="244" r="12" fill="#94a3b8"/>
+      
+  <text x="300" y="64" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Changan Alsvin Lumiere</text>
+  <text x="300" y="92" text-anchor="middle" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">2024 · SEDAN · LHR-2024-307</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="floor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <ellipse cx="300" cy="268" rx="220" ry="30" fill="url(#floor)"/>
+  
+        <path d="M98 236 L118 192 L182 144 C205 130 235 128 280 128 H350 C385 128 415 145 438 178 L492 194 C502 198 506 210 504 224 V242 H98 V236 Z" fill="#7f1d1d" stroke="#fbbf24" stroke-width="2"/>
+        <path d="M192 180 L220 140 H342 C370 140 394 155 415 180 Z" fill="#0f172a" opacity="0.92"/>
+        <line x1="296" y1="140" x2="296" y2="180" stroke="#7f1d1d" stroke-width="4"/>
+        <path d="M470 202 H500" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="188" cy="244" r="28" fill="#0f172a" stroke="#fbbf24" stroke-width="3.5"/>
+        <circle cx="188" cy="244" r="12" fill="#cbd5e1"/>
+        <circle cx="415" cy="244" r="28" fill="#0f172a" stroke="#fbbf24" stroke-width="3.5"/>
+        <circle cx="415" cy="244" r="12" fill="#cbd5e1"/>
+      
+  <text x="300" y="64" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Porsche Panamera 4</text>
+  <text x="300" y="92" text-anchor="middle" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">2024 · LUXURY · LHR-2024-605</text>
+</svg>
