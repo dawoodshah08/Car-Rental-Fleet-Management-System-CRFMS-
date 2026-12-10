@@ -3,8 +3,8 @@
 **Author:** Dawood Shah (Roll No. `25P-0571`)  
 **Institution:** FAST NUCES Peshawar — `BCS-3A`  
 **Stack:** Java 21 + Spring Boot 3.4 (Web, Data JPA, Security, Validation) · React (Vite + Bootstrap 5) · MySQL 8+ (`driveeasy_crfms`)
-#Walkthrough Video demo link
-https://drive.google.com/file/d/1F0g7-ObkjwdL0owrRJDdIB-WSqA914_D/view
+- #Walkthrough Video demo link
+- https://drive.google.com/file/d/1F0g7-ObkjwdL0owrRJDdIB-WSqA914_D/view
 ---
 
 ## 1. Architecture & OOP / SOLID Alignment (Assignments 1–3)
